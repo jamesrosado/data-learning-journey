@@ -21,14 +21,14 @@ SELECT Title , Year FROM Movies WHERE Year NOT BETWEEN 2000 AND 2010;
 SELECT Id, Title, Year FROM Movies WHERE Id BETWEEN 1 AND 5; 
 
 --SQLBolt Lesson 3 Queries with constraints (Pt.2) 
--- Ex 1: Find all the movies within this series
+-- Ex 1: Find all the movies within the Toy Story series
 SELECT Title FROM Movies WHERE Title LIKE "%Toy Story%"; 
--- Ex 2: Find all the movies made by this director
-SELECT Title , Director FROM Movies WHERE Director = "John Lasseter";
--- Ex 3: Find all the movies NOT directed by the director mentioned in ex.2 
-SELECT Title , Director FROM Movies WHERE Director NOT LIKE "John Lasseter";
--- Ex 4: Find all the movies within this series
-SELECT * FROM Movies WHERE Title LIKE "%WALL%";
+-- Ex 2: Find all the movies made by Jhon Lasseter
+SELECT Title , Director FROM Movies WHERE Director = 'John Lasseter';
+-- Ex 3: Find all the movies NOT directed by John Lasseter
+SELECT Title , Director FROM Movies WHERE Director != 'John Lasseter';
+-- Ex 4: Find all the movies within the Wall series
+SELECT * FROM Movies WHERE Title LIKE '%WALL-_';
 
 --SQLBolt Lesson 4 Filtering and sorting Querie results
 -- Ex.1: List all directors from the table alphabetically without duplicates
